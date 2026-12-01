@@ -20,7 +20,7 @@ of Python, 1 December 2026".
 
 ## Size
 
-- `main.py`: 4,038 bytes (limit 4,096)
+- `main.py`: 4,041 bytes (limit 4,096)
 - Whole repository: under the 8,192-byte limit
 - License: 0BSD
 

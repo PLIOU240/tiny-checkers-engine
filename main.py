@@ -118,9 +118,9 @@ def B(b,s,nc,pl,lm):
  return bt
 def C(b,s,nc,pl,rt,gn,lg):
  pc=sum(map(bool,b))
- lm=3000 if rt<700 else 8000 if rt<1100 else 15000 if rt<1300 else 30000
+ lm=6000 if rt<700 else 16000 if rt<1100 else 30000 if rt<1300 else 60000
  if pc<=10:lm*=2
- if lm>50000:lm=50000
+ if lm>100000:lm=100000
  if gn>16:lm=lm//2
  elif gn>8:lm=lm*3//4
  m=B(b,s,nc,pl,lm);ms=M(m)
